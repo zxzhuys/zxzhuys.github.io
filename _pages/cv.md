@@ -12,9 +12,8 @@ redirect_from:
 Education
 ======
 * **M.Eng. in Mechanical Engineering, The University of Tokyo**
-  * *Oct. 2025 - Present*
 * **B.Eng. in Electrical Engineering and Automation, Zhejiang University**
-  * *Sep. 2020 - Jun. 2025*
+
 
 Language Proficiency
 ======
@@ -34,8 +33,4 @@ Research Experience
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
 
-Skills
-======
-* **Coding**: MATLAB, C, VHDL, Markdown, LaTex
-* **Software**: MATLAB/Simulink, Code Composer Studio, PSpice, Multisim, Quartus, AutoCAD, ANSYS
 
